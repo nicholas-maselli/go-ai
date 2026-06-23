@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "go-ai"
+version = "0.1.0"
+description = "A small Python Go engine with a lightweight AI and JSON API."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Nicholas" }
+]
+dependencies = []
+
+[project.scripts]
+go-ai = "go_ai.server:main"
+go-ai-api = "go_ai.server:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

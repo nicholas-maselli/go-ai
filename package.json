@@ -1,0 +1,13 @@
+{
+  "name": "go-ai-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:web": "bun --cwd apps/web dev",
+    "build:web": "bun --cwd apps/web build",
+    "typecheck:web": "bun --cwd apps/web typecheck"
+  }
+}
+
